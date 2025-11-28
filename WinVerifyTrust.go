@@ -42,8 +42,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/Barrixar/WinVerifyTrust-Go/verify"
-	"github.com/Barrixar/WinVerifyTrust-Go/winver"
+	"github.com/elmeyer/WinVerifyTrust-Go/verify"
+	"github.com/elmeyer/WinVerifyTrust-Go/winver"
 )
 
 // reconstructPaths attempts to reconstruct file paths from command line arguments

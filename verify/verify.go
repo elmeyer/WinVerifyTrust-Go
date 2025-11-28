@@ -11,7 +11,7 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/Barrixar/WinVerifyTrust-Go/winver"
+	"github.com/elmeyer/WinVerifyTrust-Go/winver"
 	"golang.org/x/sys/windows"
 )
 

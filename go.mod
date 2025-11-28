@@ -1,4 +1,4 @@
-module github.com/Barrixar/WinVerifyTrust-Go
+module github.com/elmeyer/WinVerifyTrust-Go
 
 go 1.20.0
 
